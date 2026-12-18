@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Free online PDF tools. Convert images to PDF, merge, split, rotate, compress and convert PDF pages to JPG.">
 <meta name="theme-color" content="#1457d9">
+
+<!-- Google AdSense Site Ownership Verification -->
+<meta name="google-adsense-account" content="ca-pub-9690166365710471">
+
 <title>PDFTools Pro — Free Online PDF Tools</title>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 <style>
@@ -32,7 +36,6 @@ a{color:inherit}.top{background:#fff;border-bottom:1px solid var(--line);positio
 <button class="tool" data-tool="rotate"><div class="ico">🔄</div><strong>Rotate PDF</strong><span>Rotate all pages and save.</span></button>
 <button class="tool" data-tool="compress"><div class="ico">🗜️</div><strong>Compress PDF</strong><span>Reduce size by rebuilding pages as images.</span></button>
 </div>
-
 <section class="workspace" id="workspace">
 <h2 id="toolTitle">JPG / PNG to PDF</h2><p class="sub" id="toolDesc">Select one or more image files to create a PDF document.</p>
 <label class="drop" id="dropZone"><b>Drop files here or click to browse</b><p id="fileHint">Accepted: JPG, JPEG, PNG, WEBP • Multiple files supported</p><input id="fileInput" type="file" multiple accept="image/jpeg,image/png,image/webp,application/pdf"></label>
@@ -46,7 +49,6 @@ a{color:inherit}.top{background:#fff;border-bottom:1px solid var(--line);positio
 <section><h2 class="section-title">Free online PDF tools</h2><p style="color:#64748b">PDFTools Pro helps you handle everyday document tasks. Choose a tool above, select your files and download the result. For confidential documents, use a trusted device and keep your browser up to date.</p></section>
 </main>
 <footer class="footer"><div class="footer-inner"><div><b>PDFTools Pro</b><p>Free online PDF tools for everyday document tasks.</p></div><div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="contact.html">Contact</a><p>© <span id="year"></span> PDFTools Pro</p></div></div></footer>
-
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
@@ -104,7 +106,7 @@ function download(bytes,name,type="application/pdf"){
 function safeBase(name){return name.replace(/\.[^.]+$/,"").replace(/[^a-z0-9_-]/gi,"_").slice(0,60)||"document";}
 async function imageToPdf(){
  const pdf=await PDFLib.PDFDocument.create();
- for(const f of files){const bytes=await f.arrayBuffer();let img,embed;
+ for(const f of files){const bytes=await f.arrayBuffer();let embed;
  if(f.type==="image/png")embed=await pdf.embedPng(bytes);
  else if(f.type==="image/jpeg")embed=await pdf.embedJpg(bytes);
  else {const data=await createImageBitmap(f);const canvas=document.createElement("canvas");canvas.width=data.width;canvas.height=data.height;canvas.getContext("2d").drawImage(data,0,0);const blob=await new Promise(r=>canvas.toBlob(r,"image/jpeg",.92));embed=await pdf.embedJpg(await blob.arrayBuffer());data.close();}
