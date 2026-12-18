@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Free online PDF tools. Convert images to PDF, merge, split, rotate, compress and convert PDF pages to JPG.">
+<meta name="theme-color" content="#1457d9">
+<title>PDFTools Pro — Free Online PDF Tools</title>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<style>
+:root{--blue:#1557d9;--blue2:#0e3fa8;--ink:#14213d;--muted:#64748b;--line:#e5eaf2;--bg:#f5f8fd;--white:#fff;--green:#0f9d72}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Arial,Helvetica,sans-serif}
+a{color:inherit}.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{max-width:1160px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-size:21px;font-weight:800;letter-spacing:-.6px;color:var(--blue);text-decoration:none}.brand span{color:var(--ink)}.nav small{color:var(--muted)}
+.hero{background:linear-gradient(125deg,#103f9e,#1767e9 62%,#4389ff);color:#fff;padding:52px 20px 46px;text-align:center}.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 0 12px}.hero p{font-size:17px;color:#e6efff;margin:0 auto;max-width:660px}
+.wrap{max-width:1160px;margin:28px auto;padding:0 20px}.ad{background:#fff;border:1px dashed #cbd5e1;border-radius:12px;min-height:90px;display:flex;align-items:center;justify-content:center;color:#94a3b8;font-size:12px;margin:22px auto;text-align:center;padding:10px}.section-title{font-size:23px;margin:28px 0 15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}.tool{background:#fff;border:1px solid var(--line);border-radius:15px;padding:19px;text-align:left;cursor:pointer;transition:.18s;min-height:135px}.tool:hover,.tool.active{border-color:var(--blue);box-shadow:0 8px 25px #1c55b51a;transform:translateY(-2px)}.tool .ico{font-size:25px;margin-bottom:8px}.tool strong{display:block;font-size:16px;margin-bottom:4px}.tool span{color:var(--muted);font-size:13px}
+.workspace{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;margin:20px 0 30px;box-shadow:0 8px 30px #14213d08}.workspace h2{margin:0 0 5px;font-size:22px}.sub{color:var(--muted);margin:0 0 20px}.drop{border:2px dashed #b8c9e6;background:#f8fbff;border-radius:14px;padding:30px 15px;text-align:center;cursor:pointer}.drop.drag{border-color:var(--blue);background:#eef5ff}.drop b{display:block;font-size:16px}.drop p{margin:6px 0;color:var(--muted);font-size:13px}.drop input{display:none}.controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}.btn{border:0;border-radius:10px;background:var(--blue);color:#fff;padding:11px 17px;font-weight:700;cursor:pointer}.btn:hover{background:var(--blue2)}.btn.secondary{background:#eaf1ff;color:var(--blue)}.btn:disabled{opacity:.45;cursor:not-allowed}.field{padding:10px 12px;border:1px solid #cbd5e1;border-radius:9px;max-width:100%}.files{margin:15px 0 0;padding:0;list-style:none}.files li{display:flex;justify-content:space-between;gap:10px;padding:9px 10px;border-bottom:1px solid var(--line);font-size:13px}.files .remove{border:0;background:none;color:#dc2626;cursor:pointer}.status{margin-top:14px;padding:11px 13px;border-radius:9px;background:#f1f5f9;color:#334155;display:none;white-space:pre-wrap}.status.error{background:#fff1f2;color:#be123c}.status.ok{background:#ecfdf5;color:#047857}.note{font-size:12px;color:var(--muted);margin-top:12px}.footer{background:#101d37;color:#dbe5f6;margin-top:55px;padding:35px 20px}.footer-inner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}.footer a{color:#dbe5f6;margin-right:16px;font-size:13px}.footer p{font-size:12px;color:#a9b8d0}.hidden{display:none!important}
+@media(max-width:600px){.hero{padding:40px 18px}.workspace{padding:17px}.nav small{display:none}.controls .btn{width:100%}}
+</style>
+</head>
+<body>
+<header class="top"><div class="nav"><a class="brand" href="#">PDFTools <span>Pro</span></a><small>Simple • Fast • Private browser-based tools</small></div></header>
+<section class="hero"><h1>All Your PDF Tools.<br>One Simple Website.</h1><p>Convert, combine, split and manage PDF files right in your browser. No account required.</p></section>
+<main class="wrap">
+<div class="ad" aria-label="Advertisement">Advertisement space — add your approved Google AdSense code here</div>
+<h2 class="section-title">Choose a PDF tool</h2>
+<div class="grid" id="toolGrid">
+<button class="tool active" data-tool="images"><div class="ico">🖼️</div><strong>JPG / PNG to PDF</strong><span>Turn multiple images into one PDF.</span></button>
+<button class="tool" data-tool="merge"><div class="ico">📚</div><strong>Merge PDF</strong><span>Combine multiple PDF files.</span></button>
+<button class="tool" data-tool="pdfjpg"><div class="ico">🌄</div><strong>PDF to JPG</strong><span>Convert every PDF page to an image.</span></button>
+<button class="tool" data-tool="split"><div class="ico">✂️</div><strong>Split PDF</strong><span>Extract a page range into a new PDF.</span></button>
+<button class="tool" data-tool="rotate"><div class="ico">🔄</div><strong>Rotate PDF</strong><span>Rotate all pages and save.</span></button>
+<button class="tool" data-tool="compress"><div class="ico">🗜️</div><strong>Compress PDF</strong><span>Reduce size by rebuilding pages as images.</span></button>
+</div>
+
+<section class="workspace" id="workspace">
+<h2 id="toolTitle">JPG / PNG to PDF</h2><p class="sub" id="toolDesc">Select one or more image files to create a PDF document.</p>
+<label class="drop" id="dropZone"><b>Drop files here or click to browse</b><p id="fileHint">Accepted: JPG, JPEG, PNG, WEBP • Multiple files supported</p><input id="fileInput" type="file" multiple accept="image/jpeg,image/png,image/webp,application/pdf"></label>
+<ul class="files" id="fileList"></ul>
+<div class="controls" id="options"></div>
+<div class="controls"><button class="btn" id="runBtn">Create PDF</button><button class="btn secondary" id="clearBtn" type="button">Clear files</button></div>
+<div class="status" id="status" role="status"></div>
+<p class="note">Files are processed locally in your browser and are not uploaded to PDFTools Pro. Very large files may use significant memory.</p>
+</section>
+<div class="ad">Advertisement space — add your approved Google AdSense code here</div>
+<section><h2 class="section-title">Free online PDF tools</h2><p style="color:#64748b">PDFTools Pro helps you handle everyday document tasks. Choose a tool above, select your files and download the result. For confidential documents, use a trusted device and keep your browser up to date.</p></section>
+</main>
+<footer class="footer"><div class="footer-inner"><div><b>PDFTools Pro</b><p>Free online PDF tools for everyday document tasks.</p></div><div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="contact.html">Contact</a><p>© <span id="year"></span> PDFTools Pro</p></div></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+(() => {
+"use strict";
+const $ = id => document.getElementById(id);
+const configs = {
+ images:{title:"JPG / PNG to PDF",desc:"Select one or more image files to create a PDF document.",accept:"image/jpeg,image/png,image/webp",hint:"Accepted: JPG, JPEG, PNG, WEBP • Multiple files supported",button:"Create PDF"},
+ merge:{title:"Merge PDF",desc:"Choose two or more PDF files. They will be combined in the order shown.",accept:"application/pdf",hint:"Accepted: PDF • Select multiple files",button:"Merge PDFs"},
+ pdfjpg:{title:"PDF to JPG",desc:"Convert each page of a PDF into a JPG image and download them in a ZIP file.",accept:"application/pdf",hint:"Accepted: PDF • Select one file",button:"Convert to JPG"},
+ split:{title:"Split PDF",desc:"Extract a page range from a PDF into a separate PDF file.",accept:"application/pdf",hint:"Accepted: PDF • Select one file",button:"Extract pages"},
+ rotate:{title:"Rotate PDF",desc:"Rotate every page of a PDF by 90, 180 or 270 degrees.",accept:"application/pdf",hint:"Accepted: PDF • Select one file",button:"Rotate PDF"},
+ compress:{title:"Compress PDF",desc:"Rebuild PDF pages as compressed images. This can reduce file size, but text may no longer be selectable.",accept:"application/pdf",hint:"Accepted: PDF • Select one file",button:"Compress PDF"}
+};
+let tool="images", files=[];
+if(window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+$("year").textContent=new Date().getFullYear();
+function showStatus(msg,type=""){const el=$("status");el.textContent=msg;el.className="status "+type;el.style.display="block";}
+function clearStatus(){$("status").style.display="none";}
+function setTool(next){
+ tool=next; files=[]; $("fileInput").value=""; clearStatus();
+ document.querySelectorAll(".tool").forEach(b=>b.classList.toggle("active",b.dataset.tool===tool));
+ const c=configs[tool]; $("toolTitle").textContent=c.title;$("toolDesc").textContent=c.desc;$("fileHint").textContent=c.hint;$("fileInput").accept=c.accept;
+ $("fileInput").multiple=["images","merge"].includes(tool);$("runBtn").textContent=c.button;
+ renderFiles();renderOptions();
+}
+function renderOptions(){
+ const o=$("options");o.innerHTML="";
+ if(tool==="split"){o.innerHTML='<label>From page <input class="field" id="fromPage" type="number" min="1" value="1" style="width:90px"></label><label>To page <input class="field" id="toPage" type="number" min="1" value="1" style="width:90px"></label>';}
+ if(tool==="rotate"){o.innerHTML='<label>Rotation <select class="field" id="rotation"><option value="90">90° clockwise</option><option value="180">180°</option><option value="270">270° clockwise</option></select></label>';}
+ if(tool==="pdfjpg"||tool==="compress"){o.innerHTML='<label>Image quality <select class="field" id="quality"><option value="0.55">Smaller file</option><option value="0.72" selected>Balanced</option><option value="0.88">Higher quality</option></select></label>';}
+}
+function renderFiles(){
+ const ul=$("fileList");ul.innerHTML="";
+ files.forEach((f,i)=>{const li=document.createElement("li");const name=document.createElement("span");name.textContent=(i+1)+". "+f.name+" ("+(f.size/1024/1024).toFixed(2)+" MB)";const rm=document.createElement("button");rm.className="remove";rm.textContent="Remove";rm.onclick=()=>{files.splice(i,1);renderFiles();};li.append(name,rm);ul.append(li);});
+}
+function addFiles(list){
+ const incoming=Array.from(list||[]);
+ if(tool!=="images"&&tool!=="merge") files=[];
+ const allowed=tool==="images"?["image/jpeg","image/png","image/webp"]:["application/pdf"];
+ for(const f of incoming){if(!allowed.includes(f.type)){showStatus("Unsupported file: "+f.name,"error");continue;}if((tool!=="images"&&tool!=="merge")&&files.length)break;files.push(f);}
+ renderFiles();clearStatus();
+}
+$("dropZone").addEventListener("click",e=>{if(e.target!==$("fileInput"))$("fileInput").click();});
+$("fileInput").addEventListener("change",e=>addFiles(e.target.files));
+["dragenter","dragover"].forEach(ev=>$("dropZone").addEventListener(ev,e=>{e.preventDefault();$("dropZone").classList.add("drag");}));
+["dragleave","drop"].forEach(ev=>$("dropZone").addEventListener(ev,e=>{e.preventDefault();$("dropZone").classList.remove("drag");}));
+$("dropZone").addEventListener("drop",e=>addFiles(e.dataTransfer.files));
+$("clearBtn").onclick=()=>{files=[];$("fileInput").value="";renderFiles();clearStatus();};
+document.querySelectorAll(".tool").forEach(b=>b.addEventListener("click",()=>setTool(b.dataset.tool)));
+function download(bytes,name,type="application/pdf"){
+ const blob=new Blob([bytes],{type}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
+}
+function safeBase(name){return name.replace(/\.[^.]+$/,"").replace(/[^a-z0-9_-]/gi,"_").slice(0,60)||"document";}
+async function imageToPdf(){
+ const pdf=await PDFLib.PDFDocument.create();
+ for(const f of files){const bytes=await f.arrayBuffer();let img,embed;
+ if(f.type==="image/png")embed=await pdf.embedPng(bytes);
+ else if(f.type==="image/jpeg")embed=await pdf.embedJpg(bytes);
+ else {const data=await createImageBitmap(f);const canvas=document.createElement("canvas");canvas.width=data.width;canvas.height=data.height;canvas.getContext("2d").drawImage(data,0,0);const blob=await new Promise(r=>canvas.toBlob(r,"image/jpeg",.92));embed=await pdf.embedJpg(await blob.arrayBuffer());data.close();}
+ const page=pdf.addPage([embed.width,embed.height]);page.drawImage(embed,{x:0,y:0,width:embed.width,height:embed.height});
+ }
+ download(await pdf.save(),"pdftools-images.pdf");
+}
+async function mergePdfs(){
+ if(files.length<2)throw Error("Please select at least two PDF files.");
+ const out=await PDFLib.PDFDocument.create();
+ for(const f of files){const doc=await PDFLib.PDFDocument.load(await f.arrayBuffer());const pages=await out.copyPages(doc,doc.getPageIndices());pages.forEach(p=>out.addPage(p));}
+ download(await out.save(),"merged.pdf");
+}
+async function splitPdf(){
+ const doc=await PDFLib.PDFDocument.load(await files[0].arrayBuffer());let from=Number($("fromPage").value),to=Number($("toPage").value);
+ if(!Number.isInteger(from)||!Number.isInteger(to)||from<1||to<from||to>doc.getPageCount())throw Error("Enter a valid page range. This PDF has "+doc.getPageCount()+" pages.");
+ const out=await PDFLib.PDFDocument.create(),indices=Array.from({length:to-from+1},(_,i)=>from-1+i),pages=await out.copyPages(doc,indices);pages.forEach(p=>out.addPage(p));download(await out.save(),"split-pages.pdf");
+}
+async function rotatePdf(){
+ const doc=await PDFLib.PDFDocument.load(await files[0].arrayBuffer()),deg=Number($("rotation").value);
+ doc.getPages().forEach(p=>p.setRotation(PDFLib.degrees((p.getRotation().angle+deg)%360)));
+ download(await doc.save(),"rotated.pdf");
+}
+async function renderPdfPages(file,quality,asJpg){
+ const data=new Uint8Array(await file.arrayBuffer()),pdf=await pdfjsLib.getDocument({data}).promise;
+ if(pdf.numPages>100)throw Error("This tool is limited to 100 pages per run to protect browser memory.");
+ const zip=asJpg?new JSZip():null,rebuilt=asJpg?null:await PDFLib.PDFDocument.create();
+ for(let n=1;n<=pdf.numPages;n++){
+ const page=await pdf.getPage(n),vp=page.getViewport({scale:1.5}),canvas=document.createElement("canvas");canvas.width=Math.ceil(vp.width);canvas.height=Math.ceil(vp.height);
+ await page.render({canvasContext:canvas.getContext("2d"),viewport:vp}).promise;
+ const blob=await new Promise(resolve=>canvas.toBlob(resolve,"image/jpeg",quality));
+ if(asJpg)zip.file("page-"+String(n).padStart(3,"0")+".jpg",blob);
+ else {const img=await rebuilt.embedJpg(await blob.arrayBuffer()),p=rebuilt.addPage([img.width,img.height]);p.drawImage(img,{x:0,y:0,width:img.width,height:img.height});}
+ canvas.width=1;canvas.height=1;
+ }
+ if(asJpg){const content=await zip.generateAsync({type:"blob"});const url=URL.createObjectURL(content),a=document.createElement("a");a.href=url;a.download=safeBase(file.name)+"-jpg-pages.zip";a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);}
+ else download(await rebuilt.save(),safeBase(file.name)+"-compressed.pdf");
+}
+$("runBtn").onclick=async()=>{
+ clearStatus();if(!files.length){showStatus("Please select a file first.","error");return;}
+ if(["merge"].includes(tool)&&files.length<2){showStatus("Please select at least two PDF files.","error");return;}
+ $("runBtn").disabled=true;$("runBtn").textContent="Working…";
+ try{
+ if(tool==="images")await imageToPdf();
+ if(tool==="merge")await mergePdfs();
+ if(tool==="split")await splitPdf();
+ if(tool==="rotate")await rotatePdf();
+ if(tool==="pdfjpg")await renderPdfPages(files[0],Number($("quality").value),true);
+ if(tool==="compress")await renderPdfPages(files[0],Number($("quality").value),false);
+ showStatus("Finished. Your download should begin automatically.","ok");
+ }catch(e){console.error(e);showStatus(e.message||"Something went wrong. Try a smaller or different file.","error");}
+ finally{$("runBtn").disabled=false;$("runBtn").textContent=configs[tool].button;}
+};
+setTool("images");
+})();
+</script>
+</body>
+</html>
