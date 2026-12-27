@@ -3,169 +3,901 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Use PDFTools Pro to convert images to PDF, merge PDF files, split pages, rotate documents, convert PDF pages to JPG and reduce PDF file size in your browser.">
+<meta name="description" content="PDFTools Pro offers free browser-based PDF and image tools. Convert JPG and PNG to PDF, merge, split, rotate, compress and convert PDF pages to JPG.">
 <meta name="theme-color" content="#102b59">
 <meta name="google-adsense-account" content="ca-pub-9690166365710471">
 <title>PDFTools Pro | Free Online PDF and Image Tools</title>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com">
 <style>
-:root{--navy:#102b59;--navy2:#183d78;--blue:#2563eb;--blue-light:#eaf1ff;--ink:#17243b;--muted:#607089;--line:#e4eaf2;--bg:#f5f8fc;--white:#fff;--green:#087f5b;--shadow:0 14px 38px rgba(16,43,89,.08)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}button,input,select{font:inherit}.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:22px;font-weight:850;letter-spacing:-.8px;color:var(--navy);white-space:nowrap}.brand span{color:var(--blue)}.navlinks{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.navlinks a{font-size:13px;font-weight:700;color:#42536d}.navlinks a:hover{color:var(--blue);text-decoration:none}.hero{background:radial-gradient(circle at 85% 15%,#3d75d5 0,transparent 30%),linear-gradient(125deg,#0d2348,#173e7e 62%,#245bc0);color:#fff;padding:72px 20px 66px}.hero-inner{max-width:1000px;margin:auto;text-align:center}.eyebrow{display:inline-block;border:1px solid #ffffff55;background:#ffffff12;border-radius:99px;padding:5px 13px;font-size:12px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:#dbeafe}.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.1;letter-spacing:-1.7px;margin:18px 0 16px}.hero p{font-size:18px;line-height:1.7;color:#e0eaff;max-width:760px;margin:0 auto}.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}.hero-actions a{padding:12px 19px;border-radius:10px;font-weight:750}.primary-link{background:#fff;color:var(--navy)}.secondary-link{border:1px solid #ffffff75;color:#fff}.wrap{max-width:1180px;margin:0 auto;padding:0 22px}.trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:-25px auto 35px;position:relative}.trust{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px;text-align:center;box-shadow:var(--shadow)}.trust b{display:block;color:var(--navy);font-size:14px}.trust span{font-size:12px;color:var(--muted)}.section{padding:22px 0 30px}.section-heading{margin:0 0 8px;font-size:clamp(25px,3vw,32px);line-height:1.2;letter-spacing:-.7px;color:var(--navy)}.section-intro{max-width:820px;color:var(--muted);margin:0 0 22px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}.tool{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;text-align:left;cursor:pointer;transition:.18s;min-height:155px;color:var(--ink)}.tool:hover,.tool.active{border-color:var(--blue);box-shadow:0 10px 28px #1c55b51a;transform:translateY(-2px)}.tool .ico{font-size:27px;margin-bottom:9px}.tool strong{display:block;font-size:16px;margin-bottom:5px;color:var(--navy)}.tool span{color:var(--muted);font-size:13px;line-height:1.55}.workspace{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;margin:24px 0 36px;box-shadow:var(--shadow);scroll-margin-top:90px}.workspace h2{margin:0 0 5px;font-size:23px;color:var(--navy)}.sub{color:var(--muted);margin:0 0 20px}.drop{display:block;border:2px dashed #b8c9e6;background:#f8fbff;border-radius:14px;padding:32px 15px;text-align:center;cursor:pointer}.drop.drag{border-color:var(--blue);background:#eef5ff}.drop b{display:block;font-size:16px;color:var(--navy)}.drop p{margin:6px 0;color:var(--muted);font-size:13px}.drop input{display:none}.controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}.btn{border:0;border-radius:10px;background:var(--blue);color:#fff;padding:11px 18px;font-weight:750;cursor:pointer}.btn:hover{background:#1d4ed8}.btn.secondary{background:var(--blue-light);color:var(--blue)}.btn:disabled{opacity:.45;cursor:not-allowed}.field{padding:10px 12px;border:1px solid #cbd5e1;border-radius:9px;max-width:100%;background:#fff}.files{margin:15px 0 0;padding:0;list-style:none}.files li{display:flex;justify-content:space-between;gap:10px;padding:9px 10px;border-bottom:1px solid var(--line);font-size:13px;overflow-wrap:anywhere}.files .remove{border:0;background:none;color:#dc2626;cursor:pointer}.status{margin-top:14px;padding:11px 13px;border-radius:9px;background:#f1f5f9;color:#334155;display:none;white-space:pre-wrap}.status.error{background:#fff1f2;color:#be123c}.status.ok{background:#ecfdf5;color:#047857}.note{font-size:12px;color:var(--muted);margin-top:12px}.content-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin:14px 0}.content-card h3{color:var(--navy);font-size:19px;margin:0 0 8px}.content-card p:last-child{margin-bottom:0}.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.steps{padding-left:22px}.steps li{padding:5px 0}.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin:10px 0}.faq summary{font-weight:750;color:var(--navy);cursor:pointer}.faq details p{color:var(--muted);margin:10px 0 0}.callout{background:#edf4ff;border-left:4px solid var(--blue);padding:15px 17px;border-radius:8px;color:#334b70}.footer{background:#0c1b35;color:#dbe5f6;margin-top:45px;padding:38px 20px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:25px}.footer a{color:#dbe5f6;margin-right:16px;font-size:13px}.footer p{font-size:12px;color:#a9b8d0}.footer-nav{display:flex;flex-wrap:wrap;gap:12px}.footer-nav a{margin:0}.hidden{display:none!important}
-@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;gap:8px}.navlinks{gap:12px}.navlinks a{font-size:12px}.hero{padding:54px 18px}.trust-row{grid-template-columns:1fr;margin-top:-18px}.two-col{grid-template-columns:1fr}.workspace{padding:18px}.controls .btn{width:100%}}
+:root{
+--navy:#102b59;
+--navy2:#183d78;
+--blue:#2563eb;
+--blue-light:#eaf1ff;
+--ink:#17243b;
+--muted:#607089;
+--line:#e4eaf2;
+--bg:#f5f8fc;
+--white:#fff;
+--green:#087f5b;
+--shadow:0 14px 38px rgba(16,43,89,.08)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,select{font:inherit}
+.top{
+position:sticky;top:0;z-index:20;
+background:rgba(255,255,255,.96);
+backdrop-filter:blur(12px);
+border-bottom:1px solid var(--line)
+}
+.nav{
+max-width:1180px;margin:auto;padding:13px 22px;
+display:flex;align-items:center;justify-content:space-between;gap:20px
+}
+.brand{
+font-size:22px;font-weight:850;letter-spacing:-.8px;
+color:var(--navy);white-space:nowrap
+}
+.brand span{color:var(--blue)}
+.navlinks{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.navlinks a{font-size:13px;font-weight:700;color:#42536d}
+.navlinks a:hover{color:var(--blue);text-decoration:none}
+.hero{
+background:radial-gradient(circle at 85% 15%,#3d75d5 0,transparent 30%),
+linear-gradient(125deg,#0d2348,#173e7e 62%,#245bc0);
+color:#fff;padding:72px 20px 66px
+}
+.hero-inner{max-width:1000px;margin:auto;text-align:center}
+.eyebrow{
+display:inline-block;border:1px solid #ffffff55;
+background:#ffffff12;border-radius:99px;padding:5px 13px;
+font-size:12px;font-weight:750;letter-spacing:.08em;
+text-transform:uppercase;color:#dbeafe
+}
+.hero h1{
+font-size:clamp(34px,5vw,54px);line-height:1.1;
+letter-spacing:-1.7px;margin:18px 0 16px
+}
+.hero p{
+font-size:18px;line-height:1.7;color:#e0eaff;
+max-width:760px;margin:0 auto
+}
+.hero-actions{
+display:flex;gap:12px;justify-content:center;
+flex-wrap:wrap;margin-top:26px
+}
+.hero-actions a{padding:12px 19px;border-radius:10px;font-weight:750}
+.primary-link{background:#fff;color:var(--navy)}
+.secondary-link{border:1px solid #ffffff75;color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.trust-row{
+display:grid;grid-template-columns:repeat(3,1fr);
+gap:14px;margin:-25px auto 35px;position:relative
+}
+.trust{
+background:#fff;border:1px solid var(--line);
+border-radius:14px;padding:17px;text-align:center;
+box-shadow:var(--shadow)
+}
+.trust b{display:block;color:var(--navy);font-size:14px}
+.trust span{font-size:12px;color:var(--muted)}
+.section{padding:22px 0 30px}
+.section-heading{
+margin:0 0 8px;font-size:clamp(25px,3vw,32px);
+line-height:1.2;letter-spacing:-.7px;color:var(--navy)
+}
+.section-intro{max-width:820px;color:var(--muted);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+.tool{
+background:#fff;border:1px solid var(--line);border-radius:16px;
+padding:20px;text-align:left;cursor:pointer;transition:.18s;
+min-height:155px;color:var(--ink)
+}
+.tool:hover,.tool.active{
+border-color:var(--blue);box-shadow:0 10px 28px #1c55b51a;
+transform:translateY(-2px)
+}
+.tool .ico{font-size:27px;margin-bottom:9px}
+.tool strong{display:block;font-size:16px;margin-bottom:5px;color:var(--navy)}
+.tool span{color:var(--muted);font-size:13px;line-height:1.55}
+.workspace{
+background:#fff;border:1px solid var(--line);border-radius:18px;
+padding:26px;margin:24px 0 36px;box-shadow:var(--shadow);
+scroll-margin-top:90px
+}
+.workspace h2{margin:0 0 5px;font-size:23px;color:var(--navy)}
+.sub{color:var(--muted);margin:0 0 20px}
+.drop{
+display:block;border:2px dashed #b8c9e6;background:#f8fbff;
+border-radius:14px;padding:32px 15px;text-align:center;cursor:pointer
+}
+.drop.drag{border-color:var(--blue);background:#eef5ff}
+.drop b{display:block;font-size:16px;color:var(--navy)}
+.drop p{margin:6px 0;color:var(--muted);font-size:13px}
+.drop input{display:none}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}
+.btn{
+border:0;border-radius:10px;background:var(--blue);color:#fff;
+padding:11px 18px;font-weight:750;cursor:pointer
+}
+.btn:hover{background:#1d4ed8}
+.btn.secondary{background:var(--blue-light);color:var(--blue)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.field{
+padding:10px 12px;border:1px solid #cbd5e1;
+border-radius:9px;max-width:100%;background:#fff
+}
+.files{margin:15px 0 0;padding:0;list-style:none}
+.files li{
+display:flex;justify-content:space-between;gap:10px;
+padding:9px 10px;border-bottom:1px solid var(--line);
+font-size:13px;overflow-wrap:anywhere
+}
+.files .remove{border:0;background:none;color:#dc2626;cursor:pointer}
+.status{
+margin-top:14px;padding:11px 13px;border-radius:9px;
+background:#f1f5f9;color:#334155;display:none;white-space:pre-wrap
+}
+.status.error{background:#fff1f2;color:#be123c}
+.status.ok{background:#ecfdf5;color:#047857}
+.note{font-size:12px;color:var(--muted);margin-top:12px}
+.content-card{
+background:#fff;border:1px solid var(--line);
+border-radius:16px;padding:22px;margin:14px 0
+}
+.content-card h3{color:var(--navy);font-size:19px;margin:0 0 8px}
+.content-card p:last-child{margin-bottom:0}
+.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.steps{padding-left:22px}
+.steps li{padding:5px 0}
+.faq details{
+background:#fff;border:1px solid var(--line);
+border-radius:12px;padding:15px 17px;margin:10px 0
+}
+.faq summary{font-weight:750;color:var(--navy);cursor:pointer}
+.faq details p{color:var(--muted);margin:10px 0 0}
+.callout{
+background:#edf4ff;border-left:4px solid var(--blue);
+padding:15px 17px;border-radius:8px;color:#334b70
+}
+.footer{
+background:#0c1b35;color:#dbe5f6;margin-top:45px;padding:38px 20px
+}
+.footer-inner{
+max-width:1180px;margin:auto;display:flex;
+justify-content:space-between;flex-wrap:wrap;gap:25px
+}
+.footer a{color:#dbe5f6;margin-right:16px;font-size:13px}
+.footer p{font-size:12px;color:#a9b8d0}
+.footer-nav{display:flex;flex-wrap:wrap;gap:12px}
+.footer-nav a{margin:0}
+.hidden{display:none!important}
+@media(max-width:760px){
+.nav{align-items:flex-start;flex-direction:column;gap:8px}
+.navlinks{gap:12px}
+.navlinks a{font-size:12px}
+.hero{padding:54px 18px}
+.trust-row{grid-template-columns:1fr;margin-top:-18px}
+.two-col{grid-template-columns:1fr}
+.workspace{padding:18px}
+.controls .btn{width:100%}
+}
 </style>
 </head>
 <body>
-<header class="top"><div class="nav"><a class="brand" href="#home">PDFTools <span>Pro</span></a><nav class="navlinks" aria-label="Main navigation"><a href="#tools">PDF Tools</a><a href="#how-to">How to Use</a><a href="#guides">PDF Guides</a><a href="#faq">FAQ</a><a href="#about">About</a><a href="contact.html">Contact</a></nav></div></header>
-<section class="hero" id="home"><div class="hero-inner"><span class="eyebrow">Simple document utilities</span><h1>Practical PDF tools for everyday documents</h1><p>Convert images, combine PDF files, extract pages, rotate documents and create smaller PDF copies with straightforward tools that run in your browser.</p><div class="hero-actions"><a class="primary-link" href="#tools">Explore PDF tools</a><a class="secondary-link" href="#how-to">Learn how they work</a></div></div></section>
-<main class="wrap">
-<div class="trust-row"><div class="trust"><b>No account required</b><span>Start with a supported file</span></div><div class="trust"><b>Browser-based processing</b><span>Files are handled on your device</span></div><div class="trust"><b>Clear tool instructions</b><span>Understand each step and limitation</span></div></div>
-<section class="section" id="tools"><h2 class="section-heading">Choose the right PDF tool</h2><p class="section-intro">Select a tool to open its workspace. Check the accepted file types and review the result before using it for an important document.</p>
-<div class="grid" id="toolGrid">
-<button class="tool active" data-tool="images"><div class="ico">🖼️</div><strong>JPG / PNG to PDF</strong><span>Place one or more supported images into a single PDF document.</span></button>
-<button class="tool" data-tool="merge"><div class="ico">📚</div><strong>Merge PDF</strong><span>Combine two or more PDF files into one document in the order selected.</span></button>
-<button class="tool" data-tool="pdfjpg"><div class="ico">🌄</div><strong>PDF to JPG</strong><span>Render PDF pages as JPG images and package them in a ZIP file.</span></button>
-<button class="tool" data-tool="split"><div class="ico">✂️</div><strong>Split PDF</strong><span>Extract a continuous page range into a separate PDF file.</span></button>
-<button class="tool" data-tool="rotate"><div class="ico">🔄</div><strong>Rotate PDF</strong><span>Change the page rotation of every page in a PDF document.</span></button>
-<button class="tool" data-tool="compress"><div class="ico">🗜️</div><strong>Compress PDF</strong><span>Create an image-based PDF copy with adjustable image quality.</span></button>
-</div></section>
-<section class="workspace" id="workspace" aria-labelledby="toolTitle"><h2 id="toolTitle">JPG / PNG to PDF</h2><p class="sub" id="toolDesc">Select one or more image files to create a PDF document.</p><label class="drop" id="dropZone"><b>Drop files here or click to browse</b><p id="fileHint">Accepted: JPG, JPEG, PNG, WEBP • Multiple files supported</p><input id="fileInput" type="file" multiple accept="image/jpeg,image/png,image/webp,application/pdf"></label><ul class="files" id="fileList"></ul><div class="controls" id="options"></div><div class="controls"><button class="btn" id="runBtn" type="button">Create PDF</button><button class="btn secondary" id="clearBtn" type="button">Clear files</button></div><div class="status" id="status" role="status" aria-live="polite"></div><p class="note">Files are processed locally in your browser and are not uploaded to PDFTools Pro by this page. Very large files may use significant memory. Keep your original files until you have checked the downloaded result.</p></section>
-<section class="section" id="how-to"><h2 class="section-heading">How to use the online PDF tools</h2><p class="section-intro">The workflow is similar across the tools. The options available depend on the type of task you choose.</p><div class="content-card"><ol class="steps"><li><b>Choose a tool.</b> Select the task you want to complete from the six tools above.</li><li><b>Add your files.</b> Browse for files on your device or drag supported files into the upload area.</li><li><b>Check the options.</b> For page extraction, enter a page range. For rotation or image output, select the available setting.</li><li><b>Run the task.</b> Select the action button and keep the browser tab open while processing finishes.</li><li><b>Review the download.</b> Open the output and check page order, orientation, image quality and content.</li></ol></div></section>
-<section class="section" id="guides"><h2 class="section-heading">PDF guides and practical tips</h2><p class="section-intro">These short guides explain what each tool does, when it may be useful and what to check before sharing the finished document.</p>
-<div class="two-col">
-<article class="content-card"><h3>How to convert JPG or PNG images to PDF</h3><p>Choose JPG / PNG to PDF, select the images you want to include and create the PDF. The images are placed into the document in the order displayed in the file list. If the order matters, check the selected files before creating the document.</p><p>Use clear, correctly oriented images for better results. Very large images can create a large PDF, so consider resizing copies before conversion if file size is important.</p></article>
-<article class="content-card"><h3>How to merge PDF files</h3><p>Choose Merge PDF and select at least two PDF documents. The tool combines their pages in the order the files appear in the list. Use the file list to confirm the sequence before starting.</p><p>After merging, review the first and last pages of each source document and check that page order and formatting are as expected.</p></article>
-<article class="content-card"><h3>How to convert PDF pages to JPG</h3><p>Choose PDF to JPG, select a PDF and choose an image quality setting. Each page is rendered as a JPG image and the images are placed in a ZIP archive for download.</p><p>JPG is an image format, not an editable text document. Small text may be less readable at lower quality settings. Review the extracted images before using them.</p></article>
-<article class="content-card"><h3>How to extract pages from a PDF</h3><p>Choose Split PDF and select one PDF file. Enter the first and last page numbers for the continuous range you want to extract. Page numbering starts at 1.</p><p>The range must be valid for the selected document. This tool extracts one continuous range; it does not select separate, non-adjacent pages.</p></article>
-<article class="content-card"><h3>How to rotate PDF pages</h3><p>Choose Rotate PDF, select a document and choose a clockwise rotation amount. The current tool applies the same rotation adjustment to every page in the document.</p><p>Check pages with mixed orientations after processing. A single rotation setting may not be suitable when some pages are portrait and others are landscape.</p></article>
-<article class="content-card"><h3>What to know before compressing a PDF</h3><p>The compression tool in this version rebuilds each page as a JPEG image. This may reduce file size, but it is not lossless compression and it can affect visual quality.</p><p>Text may no longer be selectable or searchable, and interactive elements, links, forms, accessibility information or other PDF features may not be retained. Keep the original PDF and compare the output before relying on it.</p></article>
+
+<header class="top">
+<div class="nav">
+<a class="brand" href="#home">PDFTools <span>Pro</span></a>
+<nav class="navlinks" aria-label="Main navigation">
+<a href="#tools">PDF Tools</a>
+<a href="#how-to">How to Use</a>
+<a href="#guides">PDF Guides</a>
+<a href="#faq">FAQ</a>
+<a href="#about">About</a>
+<a href="contact.html">Contact</a>
+</nav>
 </div>
-<div class="callout"><b>Privacy and confidential files:</b> This page is designed to process files locally in your browser. However, do not use a shared or untrusted device for confidential documents. Your browser, extensions and device security are outside the control of this website. Always keep a secure original copy.</div>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-inner">
+<span class="eyebrow">Simple document utilities</span>
+<h1>Practical PDF tools for everyday documents</h1>
+<p>Convert images, combine PDF files, extract pages, rotate documents and create smaller PDF copies with straightforward tools that run in your browser.</p>
+<div class="hero-actions">
+<a class="primary-link" href="#tools">Explore PDF tools</a>
+<a class="secondary-link" href="#how-to">Learn how they work</a>
+</div>
+</div>
 </section>
-<section class="section faq" id="faq"><h2 class="section-heading">Frequently asked questions</h2><p class="section-intro">Answers about supported files, processing and the limits of the current tools.</p>
-<details><summary>Do I need to create an account?</summary><p>No account is required to use the tools on this page. Select a tool and add a supported file to begin.</p></details>
-<details><summary>Are my files uploaded to PDFTools Pro?</summary><p>The page's PDF operations are designed to run locally in your browser and do not send selected files to a PDFTools Pro upload server. Your browser environment, installed extensions and device may have their own data handling practices.</p></details>
-<details><summary>Which image formats can I convert to PDF?</summary><p>The image-to-PDF tool accepts JPG, JPEG, PNG and WEBP files. WEBP images are converted through the browser's image canvas before being added to the PDF.</p></details>
-<details><summary>Can I merge more than two PDF files?</summary><p>Yes. Select two or more PDF files. The tool combines them in the order shown in the selected file list.</p></details>
-<details><summary>Can I extract separate pages, such as pages 1, 4 and 7?</summary><p>The current Split PDF tool extracts one continuous page range, such as pages 1 through 4. It does not support choosing several separate page numbers.</p></details>
-<details><summary>Will PDF compression preserve searchable text?</summary><p>No guarantee. This tool converts each page into a JPEG image and builds a new PDF from those images. Text may no longer be selectable or searchable, and some original PDF features may be lost.</p></details>
-<details><summary>Why might a file fail to process?</summary><p>A file may be damaged, password-protected, unusually large or use features that the browser library cannot process. Try a smaller file or a different supported document. Do not remove password protection unless you are authorized to do so.</p></details>
-<details><summary>Does PDFTools Pro guarantee a particular output quality or file size?</summary><p>No. Output depends on the source document, browser, available device memory and selected settings. Always review the result and keep the original file.</p></details>
+
+<main class="wrap">
+
+<div class="trust-row">
+<div class="trust"><b>No account required</b><span>Start with a supported file</span></div>
+<div class="trust"><b>Browser-based processing</b><span>Files are handled on your device</span></div>
+<div class="trust"><b>Clear tool instructions</b><span>Understand each step and limitation</span></div>
+</div>
+
+<section class="section" id="tools">
+<h2 class="section-heading">Choose the right PDF tool</h2>
+<p class="section-intro">Select a tool to open its workspace. Check the accepted file types and review the result before using it for an important document.</p>
+
+<div class="grid" id="toolGrid">
+<button class="tool active" data-tool="images">
+<div class="ico">🖼️</div><strong>JPG / PNG to PDF</strong>
+<span>Place one or more supported images into a single PDF document.</span>
+</button>
+<button class="tool" data-tool="merge">
+<div class="ico">📚</div><strong>Merge PDF</strong>
+<span>Combine two or more PDF files into one document in the order selected.</span>
+</button>
+<button class="tool" data-tool="pdfjpg">
+<div class="ico">🌄</div><strong>PDF to JPG</strong>
+<span>Render PDF pages as JPG images and package them in a ZIP file.</span>
+</button>
+<button class="tool" data-tool="split">
+<div class="ico">✂️</div><strong>Split PDF</strong>
+<span>Extract a continuous page range into a separate PDF file.</span>
+</button>
+<button class="tool" data-tool="rotate">
+<div class="ico">🔄</div><strong>Rotate PDF</strong>
+<span>Change the page rotation of every page in a PDF document.</span>
+</button>
+<button class="tool" data-tool="compress">
+<div class="ico">🗜️</div><strong>Compress PDF</strong>
+<span>Create an image-based PDF copy with adjustable image quality.</span>
+</button>
+</div>
 </section>
-<section class="section" id="about"><h2 class="section-heading">About PDFTools Pro</h2><div class="content-card"><p>PDFTools Pro is a browser-based collection of simple utilities for common PDF and image document tasks. The website is intended to make everyday actions—such as combining PDF files, extracting a page range, rotating pages and converting images—easier to understand and complete.</p><p>Each tool has a defined purpose and limitations. We encourage visitors to review the instructions, retain original documents and verify every downloaded result before using or sharing it.</p><p>For questions about the website, its tools or its policies, please use the <a href="contact.html">Contact page</a>.</p></div></section>
+
+<section class="workspace" id="workspace" aria-labelledby="toolTitle">
+<h2 id="toolTitle">JPG / PNG to PDF</h2>
+<p class="sub" id="toolDesc">Select one or more image files to create a PDF document.</p>
+<label class="drop" id="dropZone">
+<b>Drop files here or click to browse</b>
+<p id="fileHint">Accepted: JPG, JPEG, PNG, WEBP • Multiple files supported</p>
+<input id="fileInput" type="file" multiple accept="image/jpeg,image/png,image/webp,application/pdf">
+</label>
+<ul class="files" id="fileList"></ul>
+<div class="controls" id="options"></div>
+<div class="controls">
+<button class="btn" id="runBtn" type="button">Create PDF</button>
+<button class="btn secondary" id="clearBtn" type="button">Clear files</button>
+</div>
+<div class="status" id="status" role="status" aria-live="polite"></div>
+<p class="note">Files are processed locally in your browser and are not uploaded to PDFTools Pro by this page. Very large files may use significant memory. Keep your original files until you have checked the downloaded result.</p>
+</section>
+
+<section class="section" id="how-to">
+<h2 class="section-heading">How to use the online PDF tools</h2>
+<p class="section-intro">The workflow is similar across the tools. The options available depend on the type of task you choose.</p>
+<div class="content-card">
+<ol class="steps">
+<li><b>Choose a tool.</b> Select the task you want to complete from the six tools above.</li>
+<li><b>Add your files.</b> Browse for files on your device or drag supported files into the upload area.</li>
+<li><b>Check the options.</b> For page extraction, enter a page range. For rotation or image output, select the available setting.</li>
+<li><b>Run the task.</b> Select the action button and keep the browser tab open while processing finishes.</li>
+<li><b>Review the download.</b> Open the output and check page order, orientation, image quality and content.</li>
+</ol>
+</div>
+</section>
+
+<section class="section" id="guides">
+<h2 class="section-heading">PDF guides and practical tips</h2>
+<p class="section-intro">These guides explain common PDF tasks, practical workflows, file limitations and ways to check your finished documents.</p>
+
+<div class="two-col">
+
+<article class="content-card">
+<h3>How to convert JPG or PNG images to PDF</h3>
+<p>Choose JPG / PNG to PDF and select the images you want to include. The tool places each image on a separate PDF page in the order displayed in the file list. Check the selected files before creating the document.</p>
+<p>Use clear, correctly oriented images for better results. If the images are very large, consider resizing copies before conversion. This can help reduce the final PDF size.</p>
+<p>After conversion, open the PDF and check that every image is present, readable and in the correct order.</p>
+</article>
+
+<article class="content-card">
+<h3>How to merge PDF files</h3>
+<p>Choose Merge PDF and select at least two PDF documents. The tool combines their pages in the order the files appear in the selected file list.</p>
+<p>Before merging, arrange the documents in the correct sequence. For example, a report might need a cover page, main report and appendix in that order.</p>
+<p>After merging, review the first and last pages of each source document. Check page order, formatting, page orientation and any important links or form elements.</p>
+</article>
+
+<article class="content-card">
+<h3>How to convert PDF pages to JPG</h3>
+<p>Choose PDF to JPG, select a PDF and choose an image quality setting. Each page is rendered as a JPG image and the images are placed in a ZIP archive for download.</p>
+<p>JPG is an image format, not an editable text document. Small text may be less readable at lower quality settings. Higher quality can create larger image files.</p>
+<p>Extract the ZIP archive and open several images to check that the text, diagrams and page edges are visible before sharing them.</p>
+</article>
+
+<article class="content-card">
+<h3>How to extract pages from a PDF</h3>
+<p>Choose Split PDF and select one PDF file. Enter the first and last page numbers for the continuous range you want to extract. Page numbering starts at 1.</p>
+<p>For example, to extract pages 3 through 7, enter 3 as the first page and 7 as the last page. The selected range must be valid for the document.</p>
+<p>This tool extracts one continuous range. It does not select separate, non-adjacent pages. Open the downloaded PDF to confirm that the correct pages were extracted.</p>
+</article>
+
+<article class="content-card">
+<h3>How to rotate PDF pages</h3>
+<p>Choose Rotate PDF, select a document and choose a clockwise rotation amount. The current tool applies the same rotation adjustment to every page in the document.</p>
+<p>Check pages with mixed orientations before processing. A single rotation setting may not be suitable when some pages are portrait and others are landscape.</p>
+<p>After downloading the rotated PDF, review the document from beginning to end to confirm that the text and images are correctly oriented.</p>
+</article>
+
+<article class="content-card">
+<h3>What to know before compressing a PDF</h3>
+<p>The compression tool in this version rebuilds each page as a JPEG image. This may reduce file size, but it is not lossless compression and it can affect visual quality.</p>
+<p>Text may no longer be selectable or searchable. Interactive elements, links, forms, accessibility information and other PDF features may not be retained.</p>
+<p>Keep the original PDF and compare the output before relying on it. Choose a higher image quality setting when readability is more important than file size.</p>
+</article>
+
+<article class="content-card">
+<h3>How to protect your privacy when using online PDF tools</h3>
+<p>PDF documents can contain personal information, financial records, business agreements and other confidential details. Before using an online PDF utility, understand how the website processes selected files.</p>
+<p>PDFTools Pro is designed to process selected files locally in your browser rather than uploading them to our website's server. However, browser extensions, device security and other software may affect your privacy.</p>
+<p>For sensitive documents, use a trusted personal device, keep your browser updated and avoid public computers. Do not use a shared or untrusted device for confidential files.</p>
+<p>Keep a secure original copy of important documents and check the downloaded result before deleting anything.</p>
+</article>
+
+<article class="content-card">
+<h3>Common PDF problems and how to fix them</h3>
+<p><b>PDF will not open:</b> The file may be damaged or incomplete. Try opening the original document in a trusted PDF reader.</p>
+<p><b>PDF processing fails:</b> Check whether the document is password-protected, unusually large or corrupted. Make sure your browser has sufficient available memory.</p>
+<p><b>Images look blurry:</b> Use higher-quality source images and review the image quality setting when converting PDF pages to JPG.</p>
+<p><b>PDF is still too large:</b> Consider reducing image dimensions or selecting a lower image quality setting. Always compare the result with your original document.</p>
+<p><b>Pages appear in the wrong order:</b> Check the selected file order before merging documents.</p>
+<p><b>Download does not start:</b> Check your browser's download permissions and ensure that downloads are not being blocked.</p>
+</article>
+
+</div>
+
+<div class="callout">
+<b>Privacy and confidential files:</b>
+This page is designed to process files locally in your browser. However, your browser, extensions and device security are outside the control of this website. Always keep a secure original copy.
+</div>
+</section>
+
+<section class="section faq" id="faq">
+<h2 class="section-heading">Frequently asked questions</h2>
+<p class="section-intro">Answers about supported files, processing and the limits of the current tools.</p>
+
+<details>
+<summary>Do I need to create an account?</summary>
+<p>No account is required to use the tools on this page. Select a tool and add a supported file to begin.</p>
+</details>
+
+<details>
+<summary>Are my files uploaded to PDFTools Pro?</summary>
+<p>The page's PDF operations are designed to run locally in your browser and do not send selected files to a PDFTools Pro upload server. Your browser environment, installed extensions and device may have their own data handling practices.</p>
+</details>
+
+<details>
+<summary>Which image formats can I convert to PDF?</summary>
+<p>The image-to-PDF tool accepts JPG, JPEG, PNG and WEBP files. WEBP images are converted through the browser's image canvas before being added to the PDF.</p>
+</details>
+
+<details>
+<summary>Can I merge more than two PDF files?</summary>
+<p>Yes. Select two or more PDF files. The tool combines them in the order shown in the selected file list.</p>
+</details>
+
+<details>
+<summary>Can I extract separate pages, such as pages 1, 4 and 7?</summary>
+<p>The current Split PDF tool extracts one continuous page range, such as pages 1 through 4. It does not support choosing several separate page numbers.</p>
+</details>
+
+<details>
+<summary>Will PDF compression preserve searchable text?</summary>
+<p>No guarantee. This tool converts each page into a JPEG image and builds a new PDF from those images. Text may no longer be selectable or searchable, and some original PDF features may be lost.</p>
+</details>
+
+<details>
+<summary>Why might a file fail to process?</summary>
+<p>A file may be damaged, password-protected, unusually large or use features that the browser library cannot process. Try a smaller file or a different supported document. Do not remove password protection unless you are authorized to do so.</p>
+</details>
+
+<details>
+<summary>Does PDFTools Pro guarantee a particular output quality or file size?</summary>
+<p>No. Output depends on the source document, browser, available device memory and selected settings. Always review the result and keep the original file.</p>
+</details>
+
+<details>
+<summary>Does PDFTools Pro store my documents?</summary>
+<p>The PDF processing functions on this page are designed to run within your browser. The website does not provide a document storage account or cloud file library. Your browser and device may retain downloads or other data according to their settings.</p>
+</details>
+
+<details>
+<summary>Can I use these tools on a mobile phone?</summary>
+<p>The website has a responsive layout for supported mobile browsers. Processing large documents may require more memory than a mobile device can provide. For large files, a desktop browser may work better.</p>
+</details>
+</section>
+
+<section class="section" id="about">
+<h2 class="section-heading">About PDFTools Pro</h2>
+<div class="content-card">
+<p>PDFTools Pro is a browser-based collection of simple utilities for common PDF and image document tasks. The website is intended to make everyday actions—such as combining PDF files, extracting a page range, rotating pages and converting images—easier to understand and complete.</p>
+<p>Our guides explain how the tools work, their supported file types and their limitations. We encourage visitors to review the instructions, retain original documents and verify every downloaded result before using or sharing it.</p>
+<p>PDFTools Pro is designed for straightforward document tasks. It does not promise perfect conversion, a particular output file size or compatibility with every PDF feature.</p>
+<p>For questions about the website, its tools or its policies, please use the <a href="contact.html">Contact page</a>.</p>
+</div>
+</section>
+
 </main>
-<footer class="footer"><div class="footer-inner"><div><b>PDFTools Pro</b><p>Practical browser-based tools for everyday PDF and image tasks.</p><p>© <span id="year"></span> PDFTools Pro. All rights reserved.</p></div><div><nav class="footer-nav" aria-label="Footer navigation"><a href="#tools">PDF Tools</a><a href="#guides">PDF Guides</a><a href="#faq">FAQ</a><a href="#about">About Us</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="contact.html">Contact Us</a></nav><p>Review each output and retain your original files.</p></div></div></footer>
+
+<footer class="footer">
+<div class="footer-inner">
+<div>
+<b>PDFTools Pro</b>
+<p>Practical browser-based tools for everyday PDF and image tasks.</p>
+<p>© <span id="year"></span> PDFTools Pro. All rights reserved.</p>
+</div>
+<div>
+<nav class="footer-nav" aria-label="Footer navigation">
+<a href="#tools">PDF Tools</a>
+<a href="#guides">PDF Guides</a>
+<a href="#faq">FAQ</a>
+<a href="#about">About Us</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Use</a>
+<a href="contact.html">Contact Us</a>
+</nav>
+<p>Review each output and retain your original files.</p>
+</div>
+</div>
+</footer>
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
 <script>
 (() => {
 "use strict";
+
 const $ = id => document.getElementById(id);
+
 const configs = {
- images:{title:"JPG / PNG to PDF",desc:"Select one or more image files to create a PDF document.",accept:"image/jpeg,image/png,image/webp",hint:"Accepted: JPG, JPEG, PNG, WEBP • Multiple files supported",button:"Create PDF"},
- merge:{title:"Merge PDF",desc:"Choose two or more PDF files. They will be combined in the order shown.",accept:"application/pdf",hint:"Accepted: PDF • Select multiple files",button:"Merge PDFs"},
- pdfjpg:{title:"PDF to JPG",desc:"Convert each page of a PDF into a JPG image and download them in a ZIP file.",accept:"application/pdf",hint:"Accepted: PDF • Select one file",button:"Convert to JPG"},
- split:{title:"Split PDF",desc:"Extract a page range from a PDF into a separate PDF file.",accept:"application/pdf",hint:"Accepted: PDF • Select one file",button:"Extract pages"},
- rotate:{title:"Rotate PDF",desc:"Rotate every page of a PDF by 90, 180 or 270 degrees.",accept:"application/pdf",hint:"Accepted: PDF • Select one file",button:"Rotate PDF"},
- compress:{title:"Compress PDF",desc:"Rebuild PDF pages as compressed images. This can reduce file size, but text may no longer be selectable.",accept:"application/pdf",hint:"Accepted: PDF • Select one file",button:"Compress PDF"}
+images:{
+title:"JPG / PNG to PDF",
+desc:"Select one or more image files to create a PDF document.",
+accept:"image/jpeg,image/png,image/webp",
+hint:"Accepted: JPG, JPEG, PNG, WEBP • Multiple files supported",
+button:"Create PDF"
+},
+merge:{
+title:"Merge PDF",
+desc:"Choose two or more PDF files. They will be combined in the order shown.",
+accept:"application/pdf",
+hint:"Accepted: PDF • Select multiple files",
+button:"Merge PDFs"
+},
+pdfjpg:{
+title:"PDF to JPG",
+desc:"Convert each page of a PDF into a JPG image and download them in a ZIP file.",
+accept:"application/pdf",
+hint:"Accepted: PDF • Select one file",
+button:"Convert to JPG"
+},
+split:{
+title:"Split PDF",
+desc:"Extract a page range from a PDF into a separate PDF file.",
+accept:"application/pdf",
+hint:"Accepted: PDF • Select one file",
+button:"Extract pages"
+},
+rotate:{
+title:"Rotate PDF",
+desc:"Rotate every page of a PDF by 90, 180 or 270 degrees.",
+accept:"application/pdf",
+hint:"Accepted: PDF • Select one file",
+button:"Rotate PDF"
+},
+compress:{
+title:"Compress PDF",
+desc:"Rebuild PDF pages as compressed images. This can reduce file size, but text may no longer be selectable.",
+accept:"application/pdf",
+hint:"Accepted: PDF • Select one file",
+button:"Compress PDF"
+}
 };
+
 let tool="images", files=[];
-if(window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+
+if(window.pdfjsLib){
+pdfjsLib.GlobalWorkerOptions.workerSrc=
+"https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+}
+
 $("year").textContent=new Date().getFullYear();
-function showStatus(msg,type=""){const el=$("status");el.textContent=msg;el.className="status "+type;el.style.display="block";}
-function clearStatus(){$("status").style.display="none";}
+
+function showStatus(msg,type=""){
+const el=$("status");
+el.textContent=msg;
+el.className="status "+type;
+el.style.display="block";
+}
+
+function clearStatus(){
+$("status").style.display="none";
+}
+
 function setTool(next){
- tool=next; files=[]; $("fileInput").value=""; clearStatus();
- document.querySelectorAll(".tool").forEach(b=>b.classList.toggle("active",b.dataset.tool===tool));
- const c=configs[tool]; $("toolTitle").textContent=c.title;$("toolDesc").textContent=c.desc;$("fileHint").textContent=c.hint;$("fileInput").accept=c.accept;
- $("fileInput").multiple=["images","merge"].includes(tool);$("runBtn").textContent=c.button;
- renderFiles();renderOptions();
+tool=next;
+files=[];
+$("fileInput").value="";
+clearStatus();
+
+document.querySelectorAll(".tool").forEach(b=>{
+b.classList.toggle("active",b.dataset.tool===tool);
+});
+
+const c=configs[tool];
+
+$("toolTitle").textContent=c.title;
+$("toolDesc").textContent=c.desc;
+$("fileHint").textContent=c.hint;
+$("fileInput").accept=c.accept;
+$("fileInput").multiple=["images","merge"].includes(tool);
+$("runBtn").textContent=c.button;
+
+renderFiles();
+renderOptions();
 }
+
 function renderOptions(){
- const o=$("options");o.innerHTML="";
- if(tool==="split"){o.innerHTML='<label>From page <input class="field" id="fromPage" type="number" min="1" value="1" style="width:90px"></label><label>To page <input class="field" id="toPage" type="number" min="1" value="1" style="width:90px"></label>';}
- if(tool==="rotate"){o.innerHTML='<label>Rotation <select class="field" id="rotation"><option value="90">90° clockwise</option><option value="180">180°</option><option value="270">270° clockwise</option></select></label>';}
- if(tool==="pdfjpg"||tool==="compress"){o.innerHTML='<label>Image quality <select class="field" id="quality"><option value="0.55">Smaller file</option><option value="0.72" selected>Balanced</option><option value="0.88">Higher quality</option></select></label>';}
+const o=$("options");
+o.innerHTML="";
+
+if(tool==="split"){
+o.innerHTML=
+'<label>From page <input class="field" id="fromPage" type="number" min="1" value="1" style="width:90px"></label>'+
+'<label>To page <input class="field" id="toPage" type="number" min="1" value="1" style="width:90px"></label>';
 }
+
+if(tool==="rotate"){
+o.innerHTML=
+'<label>Rotation <select class="field" id="rotation">'+
+'<option value="90">90° clockwise</option>'+
+'<option value="180">180°</option>'+
+'<option value="270">270° clockwise</option>'+
+'</select></label>';
+}
+
+if(tool==="pdfjpg"||tool==="compress"){
+o.innerHTML=
+'<label>Image quality <select class="field" id="quality">'+
+'<option value="0.55">Smaller file</option>'+
+'<option value="0.72" selected>Balanced</option>'+
+'<option value="0.88">Higher quality</option>'+
+'</select></label>';
+}
+}
+
 function renderFiles(){
- const ul=$("fileList");ul.innerHTML="";
- files.forEach((f,i)=>{const li=document.createElement("li");const name=document.createElement("span");name.textContent=(i+1)+". "+f.name+" ("+(f.size/1024/1024).toFixed(2)+" MB)";const rm=document.createElement("button");rm.className="remove";rm.textContent="Remove";rm.onclick=()=>{files.splice(i,1);renderFiles();};li.append(name,rm);ul.append(li);});
-}
-function addFiles(list){
- const incoming=Array.from(list||[]);
- if(tool!=="images"&&tool!=="merge") files=[];
- const allowed=tool==="images"?["image/jpeg","image/png","image/webp"]:["application/pdf"];
- for(const f of incoming){if(!allowed.includes(f.type)){showStatus("Unsupported file: "+f.name,"error");continue;}if((tool!=="images"&&tool!=="merge")&&files.length)break;files.push(f);}
- renderFiles();clearStatus();
-}
-$("dropZone").addEventListener("click",e=>{if(e.target!==$("fileInput"))$("fileInput").click();});
-$("fileInput").addEventListener("change",e=>addFiles(e.target.files));
-["dragenter","dragover"].forEach(ev=>$("dropZone").addEventListener(ev,e=>{e.preventDefault();$("dropZone").classList.add("drag");}));
-["dragleave","drop"].forEach(ev=>$("dropZone").addEventListener(ev,e=>{e.preventDefault();$("dropZone").classList.remove("drag");}));
-$("dropZone").addEventListener("drop",e=>addFiles(e.dataTransfer.files));
-$("clearBtn").onclick=()=>{files=[];$("fileInput").value="";renderFiles();clearStatus();};
-document.querySelectorAll(".tool").forEach(b=>b.addEventListener("click",()=>setTool(b.dataset.tool)));
-function download(bytes,name,type="application/pdf"){
- const blob=new Blob([bytes],{type}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
-}
-function safeBase(name){return name.replace(/\.[^.]+$/,"").replace(/[^a-z0-9_-]/gi,"_").slice(0,60)||"document";}
-async function imageToPdf(){
- const pdf=await PDFLib.PDFDocument.create();
- for(const f of files){const bytes=await f.arrayBuffer();let embed;
- if(f.type==="image/png")embed=await pdf.embedPng(bytes);
- else if(f.type==="image/jpeg")embed=await pdf.embedJpg(bytes);
- else {const data=await createImageBitmap(f);const canvas=document.createElement("canvas");canvas.width=data.width;canvas.height=data.height;canvas.getContext("2d").drawImage(data,0,0);const blob=await new Promise(r=>canvas.toBlob(r,"image/jpeg",.92));embed=await pdf.embedJpg(await blob.arrayBuffer());data.close();}
- const page=pdf.addPage([embed.width,embed.height]);page.drawImage(embed,{x:0,y:0,width:embed.width,height:embed.height});
- }
- download(await pdf.save(),"pdftools-images.pdf");
-}
-async function mergePdfs(){
- if(files.length<2)throw Error("Please select at least two PDF files.");
- const out=await PDFLib.PDFDocument.create();
- for(const f of files){const doc=await PDFLib.PDFDocument.load(await f.arrayBuffer());const pages=await out.copyPages(doc,doc.getPageIndices());pages.forEach(p=>out.addPage(p));}
- download(await out.save(),"merged.pdf");
-}
-async function splitPdf(){
- const doc=await PDFLib.PDFDocument.load(await files[0].arrayBuffer());let from=Number($("fromPage").value),to=Number($("toPage").value);
- if(!Number.isInteger(from)||!Number.isInteger(to)||from<1||to<from||to>doc.getPageCount())throw Error("Enter a valid page range. This PDF has "+doc.getPageCount()+" pages.");
- const out=await PDFLib.PDFDocument.create(),indices=Array.from({length:to-from+1},(_,i)=>from-1+i),pages=await out.copyPages(doc,indices);pages.forEach(p=>out.addPage(p));download(await out.save(),"split-pages.pdf");
-}
-async function rotatePdf(){
- const doc=await PDFLib.PDFDocument.load(await files[0].arrayBuffer()),deg=Number($("rotation").value);
- doc.getPages().forEach(p=>p.setRotation(PDFLib.degrees((p.getRotation().angle+deg)%360)));
- download(await doc.save(),"rotated.pdf");
-}
-async function renderPdfPages(file,quality,asJpg){
- const data=new Uint8Array(await file.arrayBuffer()),pdf=await pdfjsLib.getDocument({data}).promise;
- if(pdf.numPages>100)throw Error("This tool is limited to 100 pages per run to protect browser memory.");
- const zip=asJpg?new JSZip():null,rebuilt=asJpg?null:await PDFLib.PDFDocument.create();
- for(let n=1;n<=pdf.numPages;n++){
- const page=await pdf.getPage(n),vp=page.getViewport({scale:1.5}),canvas=document.createElement("canvas");canvas.width=Math.ceil(vp.width);canvas.height=Math.ceil(vp.height);
- await page.render({canvasContext:canvas.getContext("2d"),viewport:vp}).promise;
- const blob=await new Promise(resolve=>canvas.toBlob(resolve,"image/jpeg",quality));
- if(asJpg)zip.file("page-"+String(n).padStart(3,"0")+".jpg",blob);
- else {const img=await rebuilt.embedJpg(await blob.arrayBuffer()),p=rebuilt.addPage([img.width,img.height]);p.drawImage(img,{x:0,y:0,width:img.width,height:img.height});}
- canvas.width=1;canvas.height=1;
- }
- if(asJpg){const content=await zip.generateAsync({type:"blob"});const url=URL.createObjectURL(content),a=document.createElement("a");a.href=url;a.download=safeBase(file.name)+"-jpg-pages.zip";a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);}
- else download(await rebuilt.save(),safeBase(file.name)+"-compressed.pdf");
-}
-$("runBtn").onclick=async()=>{
- clearStatus();if(!files.length){showStatus("Please select a file first.","error");return;}
- if(["merge"].includes(tool)&&files.length<2){showStatus("Please select at least two PDF files.","error");return;}
- $("runBtn").disabled=true;$("runBtn").textContent="Working…";
- try{
- if(tool==="images")await imageToPdf();
- if(tool==="merge")await mergePdfs();
- if(tool==="split")await splitPdf();
- if(tool==="rotate")await rotatePdf();
- if(tool==="pdfjpg")await renderPdfPages(files[0],Number($("quality").value),true);
- if(tool==="compress")await renderPdfPages(files[0],Number($("quality").value),false);
- showStatus("Finished. Your download should begin automatically.","ok");
- }catch(e){console.error(e);showStatus(e.message||"Something went wrong. Try a smaller or different file.","error");}
- finally{$("runBtn").disabled=false;$("runBtn").textContent=configs[tool].button;}
+const ul=$("fileList");
+ul.innerHTML="";
+
+files.forEach((f,i)=>{
+const li=document.createElement("li");
+const name=document.createElement("span");
+
+name.textContent=
+(i+1)+". "+f.name+" ("+(f.size/1024/1024).toFixed(2)+" MB)";
+
+const rm=document.createElement("button");
+rm.className="remove";
+rm.textContent="Remove";
+
+rm.onclick=()=>{
+files.splice(i,1);
+renderFiles();
 };
+
+li.append(name,rm);
+ul.append(li);
+});
+}
+
+function addFiles(list){
+const incoming=Array.from(list||[]);
+
+if(tool!=="images"&&tool!=="merge"){
+files=[];
+}
+
+const allowed=tool==="images"
+?["image/jpeg","image/png","image/webp"]
+:["application/pdf"];
+
+for(const f of incoming){
+if(!allowed.includes(f.type)){
+showStatus("Unsupported file: "+f.name,"error");
+continue;
+}
+
+if((tool!=="images"&&tool!=="merge")&&files.length)break;
+
+files.push(f);
+}
+
+renderFiles();
+clearStatus();
+}
+
+$("dropZone").addEventListener("click",e=>{
+if(e.target!==$("fileInput"))$("fileInput").click();
+});
+
+$("fileInput").addEventListener("change",e=>{
+addFiles(e.target.files);
+});
+
+["dragenter","dragover"].forEach(ev=>{
+$("dropZone").addEventListener(ev,e=>{
+e.preventDefault();
+$("dropZone").classList.add("drag");
+});
+});
+
+["dragleave","drop"].forEach(ev=>{
+$("dropZone").addEventListener(ev,e=>{
+e.preventDefault();
+$("dropZone").classList.remove("drag");
+});
+});
+
+$("dropZone").addEventListener("drop",e=>{
+addFiles(e.dataTransfer.files);
+});
+
+$("clearBtn").onclick=()=>{
+files=[];
+$("fileInput").value="";
+renderFiles();
+clearStatus();
+};
+
+document.querySelectorAll(".tool").forEach(b=>{
+b.addEventListener("click",()=>{
+setTool(b.dataset.tool);
+$("workspace").scrollIntoView({behavior:"smooth",block:"start"});
+});
+});
+
+function download(bytes,name,type="application/pdf"){
+const blob=new Blob([bytes],{type});
+const url=URL.createObjectURL(blob);
+const a=document.createElement("a");
+
+a.href=url;
+a.download=name;
+document.body.appendChild(a);
+a.click();
+a.remove();
+
+setTimeout(()=>URL.revokeObjectURL(url),1500);
+}
+
+function safeBase(name){
+return name.replace(/\.[^.]+$/,"")
+.replace(/[^a-z0-9_-]/gi,"_")
+.slice(0,60)||"document";
+}
+
+async function imageToPdf(){
+const pdf=await PDFLib.PDFDocument.create();
+
+for(const f of files){
+const bytes=await f.arrayBuffer();
+let embed;
+
+if(f.type==="image/png"){
+embed=await pdf.embedPng(bytes);
+}else if(f.type==="image/jpeg"){
+embed=await pdf.embedJpg(bytes);
+}else{
+const data=await createImageBitmap(f);
+const canvas=document.createElement("canvas");
+
+canvas.width=data.width;
+canvas.height=data.height;
+
+canvas.getContext("2d").drawImage(data,0,0);
+
+const blob=await new Promise(r=>
+canvas.toBlob(r,"image/jpeg",.92)
+);
+
+embed=await pdf.embedJpg(await blob.arrayBuffer());
+data.close();
+}
+
+const page=pdf.addPage([embed.width,embed.height]);
+
+page.drawImage(embed,{
+x:0,y:0,width:embed.width,height:embed.height
+});
+}
+
+download(await pdf.save(),"pdftools-images.pdf");
+}
+
+async function mergePdfs(){
+if(files.length<2){
+throw Error("Please select at least two PDF files.");
+}
+
+const out=await PDFLib.PDFDocument.create();
+
+for(const f of files){
+const doc=await PDFLib.PDFDocument.load(await f.arrayBuffer());
+const pages=await out.copyPages(doc,doc.getPageIndices());
+
+pages.forEach(p=>out.addPage(p));
+}
+
+download(await out.save(),"merged.pdf");
+}
+
+async function splitPdf(){
+const doc=await PDFLib.PDFDocument.load(await files[0].arrayBuffer());
+
+let from=Number($("fromPage").value);
+let to=Number($("toPage").value);
+
+if(!Number.isInteger(from)||!Number.isInteger(to)||
+from<1||to<from||to>doc.getPageCount()){
+throw Error("Enter a valid page range. This PDF has "+doc.getPageCount()+" pages.");
+}
+
+const out=await PDFLib.PDFDocument.create();
+
+const indices=Array.from(
+{length:to-from+1},
+(_,i)=>from-1+i
+);
+
+const pages=await out.copyPages(doc,indices);
+
+pages.forEach(p=>out.addPage(p));
+
+download(await out.save(),"split-pages.pdf");
+}
+
+async function rotatePdf(){
+const doc=await PDFLib.PDFDocument.load(await files[0].arrayBuffer());
+const deg=Number($("rotation").value);
+
+doc.getPages().forEach(p=>{
+p.setRotation(PDFLib.degrees((p.getRotation().angle+deg)%360));
+});
+
+download(await doc.save(),"rotated.pdf");
+}
+
+async function renderPdfPages(file,quality,asJpg){
+const data=new Uint8Array(await file.arrayBuffer());
+
+const pdf=await pdfjsLib.getDocument({data}).promise;
+
+if(pdf.numPages>100){
+throw Error("This tool is limited to 100 pages per run to protect browser memory.");
+}
+
+const zip=asJpg?new JSZip():null;
+const rebuilt=asJpg?null:await PDFLib.PDFDocument.create();
+
+for(let n=1;n<=pdf.numPages;n++){
+const page=await pdf.getPage(n);
+const vp=page.getViewport({scale:1.5});
+
+const canvas=document.createElement("canvas");
+
+canvas.width=Math.ceil(vp.width);
+canvas.height=Math.ceil(vp.height);
+
+await page.render({
+canvasContext:canvas.getContext("2d"),
+viewport:vp
+}).promise;
+
+const blob=await new Promise(resolve=>
+canvas.toBlob(resolve,"image/jpeg",quality)
+);
+
+if(asJpg){
+zip.file("page-"+String(n).padStart(3,"0")+".jpg",blob);
+}else{
+const img=await rebuilt.embedJpg(await blob.arrayBuffer());
+
+const p=rebuilt.addPage([img.width,img.height]);
+
+p.drawImage(img,{
+x:0,y:0,width:img.width,height:img.height
+});
+}
+
+canvas.width=1;
+canvas.height=1;
+}
+
+if(asJpg){
+const content=await zip.generateAsync({type:"blob"});
+const url=URL.createObjectURL(content);
+const a=document.createElement("a");
+
+a.href=url;
+a.download=safeBase(file.name)+"-jpg-pages.zip";
+document.body.appendChild(a);
+a.click();
+a.remove();
+
+setTimeout(()=>URL.revokeObjectURL(url),1500);
+}else{
+download(
+await rebuilt.save(),
+safeBase(file.name)+"-compressed.pdf"
+);
+}
+}
+
+$("runBtn").onclick=async()=>{
+clearStatus();
+
+if(!files.length){
+showStatus("Please select a file first.","error");
+return;
+}
+
+if(tool==="merge"&&files.length<2){
+showStatus("Please select at least two PDF files.","error");
+return;
+}
+
+$("runBtn").disabled=true;
+$("runBtn").textContent="Working…";
+
+try{
+if(tool==="images")await imageToPdf();
+if(tool==="merge")await mergePdfs();
+if(tool==="split")await splitPdf();
+if(tool==="rotate")await rotatePdf();
+
+if(tool==="pdfjpg"){
+await renderPdfPages(files[0],Number($("quality").value),true);
+}
+
+if(tool==="compress"){
+await renderPdfPages(files[0],Number($("quality").value),false);
+}
+
+showStatus(
+"Finished. Your download should begin automatically.",
+"ok"
+);
+
+}catch(e){
+console.error(e);
+showStatus(
+e.message||"Something went wrong. Try a smaller or different file.",
+"error"
+);
+}finally{
+$("runBtn").disabled=false;
+$("runBtn").textContent=configs[tool].button;
+}
+};
+
 setTool("images");
+
 })();
 </script>
 </body>
